@@ -4,9 +4,16 @@ description: "SSHCraft ist ein quelloffener SSH-Client in Rust, der Hosts und Sc
 metaTitle: "SSHCraft: mein SSH-Client mit eigenem Sync-Server"
 metaDescription: "SSHCraft ist ein quelloffener SSH-Client in Rust, der Hosts und Schlüssel über einen eigenen Server Ende-zu-Ende verschlüsselt synchronisiert."
 date: 2026-11-16
+updated: 2026-12-05
 author: "Moritz Kohm"
 tags: ["sshcraft", "ssh", "rust", "open-source", "self-hosting"]
 ---
+
+<Callout type="info" title="SSHCraft ist eingestellt">
+Ich entwickle SSHCraft nicht mehr weiter und arbeite stattdessen an Voltius mit.
+Warum, steht im Beitrag [Voltius: warum ich SSHCraft eingestellt habe](/de/news/voltius-2026-12).
+Der Quellcode bleibt auf GitHub, neue Versionen gibt es nicht mehr.
+</Callout>
 
 Seit heute gibt es die erste Version von **SSHCraft**, einem SSH-Client, den
 ich in den letzten Tagen gebaut habe. Er läuft unter Windows, Linux und FreeBSD,

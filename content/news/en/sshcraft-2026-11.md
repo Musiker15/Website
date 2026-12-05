@@ -3,9 +3,16 @@ title: "SSHCraft: my own SSH client with self-hosted sync"
 description: "SSHCraft is an open source SSH client written in Rust. It syncs hosts and keys between devices through your own server, free and end-to-end encrypted. What it does, how it came about and what comes next."
 metaDescription: "SSHCraft is an open source SSH client in Rust that syncs hosts and keys between devices through your own server, end-to-end encrypted."
 date: 2026-11-16
+updated: 2026-12-05
 author: "Moritz Kohm"
 tags: ["sshcraft", "ssh", "rust", "open-source", "self-hosting"]
 ---
+
+<Callout type="info" title="SSHCraft is discontinued">
+I no longer work on SSHCraft and contribute to Voltius instead. The reasons are
+in [Voltius: why I stopped SSHCraft](/en/news/voltius-2026-12). The source stays
+on GitHub, but there will be no new releases.
+</Callout>
 
 The first version of **SSHCraft** is out today. It is an SSH client I have been
 building over the last few days. It runs on Windows, Linux and FreeBSD, macOS

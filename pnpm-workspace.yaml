@@ -125,3 +125,10 @@ overrides:
   # parse front matter through gray-matter. Can go once gray-matter moves off
   # js-yaml 3.
   argparse@<2: '3.0.3'
+
+  # GHSA-ghv9-86vm-4v8m / CVE-2026-137199 (critical): cross-spawn, command
+  # injection on Windows when spawning batch files. Affected: >= 7.0.0,
+  # < 7.1.0, patched in 7.1.0. Comes in through eslint (dev scope), which asks
+  # for ^7.0.6 even in 10.16.0, so 7.1.2 sits inside its range. Bounded to the
+  # 7.x line on purpose: 8.0.0 is out, but eslint has not moved to it.
+  cross-spawn@>=7.0.0 <7.1.0: '7.1.2'

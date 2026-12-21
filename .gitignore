@@ -46,6 +46,7 @@ playwright-report/
 test-results/
 .lighthouseci/
 CLAUDE.md
+AGENTS.md
 
 # --- Environment-Dateien (NIEMALS committen) ----------------
 .env

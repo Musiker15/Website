@@ -49,7 +49,11 @@ overrides:
   # empty merge sources, the same merge-key class a third time. Affected:
   # >= 3.0.0, < 3.15.2, patched in 3.15.2. Lower bound raised again; the
   # parent is still gray-matter, which asks for ^3.13.1.
-  js-yaml@<3.15.2: '3.15.2'
+  #
+  # GHSA-2xrw-5p2q-h55j (high): uncontrolled resource consumption. Affected:
+  # >= 3.0.0, < 3.15.3, patched in 3.15.3. This is a range now: the exact
+  # version kept Dependabot from raising js-yaml on its own.
+  js-yaml@3: '>=3.15.3 <4'
 
   # GHSA-52cp-r559-cp3m (high): dieselbe Merge-Key-Klasse, aber im 4.x-Zweig.
   # Betroffen: >= 4.0.0, < 4.3.0, gepatcht in 4.3.0. Trifft das transitive
@@ -109,7 +113,11 @@ overrides:
   # override pushes it a major past that. Verified by building before and
   # after and comparing the generated CSS: identical. Can go once typography
   # moves to 7.x itself.
-  postcss-selector-parser@<7.1.6: '7.1.6'
+  #
+  # GHSA-67xj-gfww-g738 (moderate): the same class again. Affected: >= 7.0.0,
+  # < 7.1.8, patched in 7.1.8. This is a range now: the exact version made the
+  # Dependabot security update fail.
+  postcss-selector-parser@<7.1.8: '>=7.1.8 <8'
 
   # GHSA-hp3w-g68c-fv3c (moderate): sprintf-js denial of service through
   # unbounded precision specifiers. Affected: <= 1.1.3, and there is no fixed
